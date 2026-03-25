@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunrise Hostel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <h1>Sunrise Hostel</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  
+  <section id="home" class="banner">
+    <div class="container center">
+      <h2>Welcome to Sunrise Hostel</h2>
+      <p>Your home away from home</p>
+      <a href="#rooms" class="btn">Book Now</a>
+    </div>
+  </section>
+  
+  <section id="about">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>
+        We offer comfortable and affordable hostel accommodation with all necessary facilities for students and travelers. Located in the heart of the city, Sunrise Hostel is the perfect place for relaxation and study.
+      </p>
+    </div>
+  </section>
+  
+  <section id="rooms">
+    <div class="container">
+      <h2>Our Rooms</h2>
+      <div class="rooms-grid">
+        <div class="room-card">
+          <img src="img/single-room.jpg" alt="Single Room">
+          <h3>Single Room</h3>
+          <p>Private room with bed, wardrobe, study table, and attached bathroom.</p>
+          <span>₹500/night</span>
+        </div>
+        <div class="room-card">
+          <img src="img/double-room.jpg" alt="Double Room">
+          <h3>Double Room</h3>
+          <p>Shared room with two beds, separate wardrobes, and common study area.</p>
+          <span>₹350/night</span>
+        </div>
+        <div class="room-card">
+          <img src="img/dorm.jpg" alt="Dormitory">
+          <h3>Dormitory</h3>
+          <p>Shared dorm for up to 6, lockers per bed, free Wi-Fi, and air conditioning.</p>
+          <span>₹200/night</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="img/hostel1.jpg" alt="Hostel View">
+        <img src="img/hostel2.jpg" alt="Common Area">
+        <img src="img/hostel3.jpg" alt="Study Area">
+        <img src="img/hostel4.jpg" alt="Cafeteria">
+      </div>
+    </div>
+  </section>
+  
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <div id="form-message"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container center">
+      <p>© 2026 Sunrise Hostel. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
